@@ -534,3 +534,16 @@ To better orient ourselves when reporting violations and checking for duplicates
 - **Why:** First-time users, particularly newcomers who are the main target audience of the application, may not understand the purpose of these features or when to use each one. The application should provide concise explanations to clarify when users should post a question in the Jar, browse the Pinboard or contact a Support Buddy.
 - **Severity:** 2
 
+# 3. Which paper prototype you selected and why. If you decided to move features from one to another, specify which ones and how you plan to do them.
+
+Although both versions present usability issues, we decided to select the **mobile version of JarGone** because, overall, it handles some important aspects of the user experience and task completion more effectively.
+
+One of the main reasons behind our decision is the management of buddy requests and their status. The mobile version provides a clearer distinction between sent requests and assigned buddies, making it easier for users to understand whether a request is still pending. This is particularly important because the buddy-matching process requires an explicit response from the receiving colleague. The desktop evaluation highlighted significant problems in this area, including the absence of a dedicated place to view incoming invitations and insufficient feedback about the status of outgoing requests.
+
+The application's main workflows are related to asking questions, answering colleagues' questions, and requesting help from a buddy or an expert. The mobile prototype organizes these interactions into a more direct and intuitive task-oriented experience.
+
+Moreover, the mobile prototype prioritizes the most relevant content and actions within a more compact interface.
+
+Finally, we considered the issues revealed by the heuristic evaluations of the mobile version addressable through targeted improvements without having to redesign the overall structure of the application.
+
+We therefore believe that starting from the mobile prototype will allow us to preserve its stronger interaction patterns while using the heuristic evaluation results to improve its weaknesses.
