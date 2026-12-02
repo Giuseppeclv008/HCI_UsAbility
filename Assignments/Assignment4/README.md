@@ -547,16 +547,43 @@ Finally, we considered the issues revealed by the heuristic evaluations of the m
 
 We therefore believe that starting from the mobile prototype will allow us to preserve its stronger interaction patterns while using the heuristic evaluation results to improve its weaknesses.
 
+No features were transferred from the desktop prototype to the mobile prototype. The planned improvements are based on the heuristic evaluation of the selected mobile version.
+
 # 4. Medium-fidelity Prototype
 
+The medium-fidelity prototype was developed using Figma and includes two interactive screens:
 
+- Home – Got a question?
+- Ask a question
+
+These screens were selected because they represent the main entry point of the application and one of its core functionalities: asking a question.
+
+They are among the most frequently used screens and allow us to address several heuristic violations identified during the evaluation, including issues related to clarity, error prevention, user control and interaction efficiency.
+
+[Access the interactive Figma prototype]
+
+### Violations addressed in the medium-fidelity prototype
+
+The following table presents the heuristic violations addressed during the transition from the paper prototype to the medium-fidelity prototype, highlighting the implemented improvements.
+
+| Violation ID | Severity | Affected screens | Before | Implemented improvements |
+|:---:|:---:|---|---|---|
+| **4** | 3 | Home – Got a question? | The *Explore questions* label on the Jar does not clearly distinguish open questions from resolved questions. | Replaced the label with **Open questions** and added the subtitle *Colleagues' & my questions*, clarifying the content accessible through the Jar. |
+| **6** | 1 | Home – Got a question? | The message *Swipe to see our growth* does not specify whose growth is represented. | Replaced the message with **Swipe to see our team's growth**, explicitly referring to collective team progress. |
+| **7** | 2 | Draft saved dialog | The feedback pop-up does not provide an explicit dismissal action. | Added a **Back to Home** button, allowing users to dismiss the feedback dialog and continue navigating. |
+| **10** | 2 | Ask a question | Users can select only one category through a drop-down menu. | Replaced the drop-down menu with **checkboxes**, allowing multiple category selection. Added the instruction *Select one or more categories*. |
+| **15** | 2 | Discard question dialog | The *Cancel* and *Discard* buttons do not clearly communicate their consequences. | Introduced explicit action labels: **Keep editing** and **Delete question**. Added a warning explaining that the operation is irreversible and that changes and saved drafts will be lost. |
+| **18** | 1–3 | Home<br>Ask a question | Publishing a question requires saving it as a draft before dragging it into the Jar. | Introduced a **Publish** button that initiates the publication process without requiring the question to be saved as a draft. Draft creation is now optional. Added a dedicated draft-saving dialog and a **My drafts** button with a counter on the Home screen. The drag-and-drop interaction is intentionally retained (see Section 5.2). |
+| **21** | 2 | Ask a question | Generic error feedback does not identify which mandatory fields are incomplete. | Introduced **field-specific validation**. Incomplete mandatory fields are highlighted with a thicker border and a contextual error message. Publication is prevented until all mandatory fields are completed. |
 
 # 5. Plan for the Hi-fi Prototype 
 Based on the results of the heuristic evaluations, we identified several improvements to be introduced in the high-fidelity prototype of JarGone.
 
 The following plan distinguishes between the planned improvements and the design choices that we decided to preserve.
 
-The violation IDs refer to the numbered list of violations reported in Section 2 under **Mobile version**. Violations already addressed in the medium-fidelity prototype are not included.
+The violation IDs refer to the numbered list of violations reported in Section 2 under **Mobile version**.
+
+Violations fully addressed in the medium-fidelity prototype are not included in the planned improvements. Partially addressed violations are included where further improvements or design justifications are required.
 
 ## 5.1 Planned improvements
 
@@ -564,84 +591,13 @@ The violation IDs refer to the numbered list of violations reported in Section 2
 |:---:|:---:|---|---|---|
 | **3** | 3 | Home – Team growth | The number of answered questions is displayed without specifying the reference time period. | Introduce a more informative message: *"Your team has answered N questions this week."* |
 | **5** | 2 | Answer submission pop-up | The message *Answer published!* and the *Go to Pinboard* button suggest that the answer is immediately available on the Pinboard. | **Title:** *Answer submitted!*<br><br>**Message:** "Your answer has been sent to the question's author. If accepted as the solution, it will appear on the Pinboard."<br><br>**Button:** Keep only *Back to colleagues' questions*. |
+| **7** | 2 | Request sent pop-up | The confirmation pop-up does not provide an explicit dismissal action. | Add a *Back to Buddies* button, allowing users to dismiss the confirmation and continue navigating. |
 | **8** | 3 | Question details<br>Answer question | Users cannot edit or delete their previously submitted answers. | After submitting an answer, replace the *Answer question* button with *Edit answer* and *Delete answer*.<br><br>**Edit answer:** Reopen the Answer question screen with the previously submitted answer and the buttons *Discard changes* and *Save changes*. The updated answer replaces the previous one and becomes visible to the question's author.<br><br>**Delete answer:** Introduce a confirmation pop-up with *Keep answer* and *Delete answer*.<br><br>Both operations will include confirmation and success feedback and will only be available while the question is still open. |
 | **8** | 3 | Support Buddy details | Users can submit a match request without being explicitly informed about the constraints of an established match. | Introduce a confirmation pop-up before submitting a match request, informing the Smart Worker that:<br>• Only one Support Buddy can be assigned at a time.<br>• Only the Support Buddy can terminate an established match.<br>• The Smart Worker can cancel the request while it is still pending. |
+| **8** | 3 | My questions<br>Question details<br>Pinboard | Users cannot delete their previously published questions, regardless of their status. | Introduce a *Delete question* option available only to the question's author, for both open and resolved questions.<br><br>Before deletion, display a confirmation pop-up with *Keep question* and *Delete question*, explicitly warning the user that the question and its associated answers will be permanently deleted.<br><br>If the question has already been resolved, it will also be removed from the Pinboard.<br><br>Provide appropriate feedback after successful deletion. |
 | **9** | 2 | Notification Center | There is no direct way to return to the previously visited screen. | Add a back arrow to the header, allowing users to return to the previous screen without restarting their navigation flow. |
-| **12** | 1 | Jar pop-up | The *Answer others* button is inconsistent with the destination screen title, *Colleagues' questions*. | Rename the button to *Answer colleagues' questions*. |
-| **13** | 1 | Message Request | The two opposite actions use inconsistent labels: *Decline* and *Accept request*. | Standardize the button labels to *Decline* and *Accept*. |
-| **14** | 2 | Answer question | Users can discard an answer without confirming the operation. | Introduce a confirmation pop-up with *Keep editing* and *Discard answer*, followed by appropriate feedback. |
-| **14** | 2 | Support Buddy details | Users can cancel a pending match request without confirming their decision. | Introduce a confirmation pop-up with *Keep request* and *Cancel request*, followed by feedback confirming the cancellation. |
-| **16** | 3 | Colleagues' questions<br>Pinboard | Limited search and filtering functionalities make it difficult to find relevant questions. | **Search:** Introduce a search bar that considers question titles, descriptions and tags.<br><br>**Filters:** Add a *Filters* button next to the search bar, opening a panel with categories represented by checkboxes to allow multiple category selection. |
-| **16** | 3 | Buddies | Limited search and filtering functionalities make it difficult to identify suitable Support Buddies. | **Search:** Allow users to search by name, surname and skills.<br><br>**Filters:** Add a *Filters* button that opens a panel with selectable categories. |
-| **17** | 3 | Message Request<br>Expert Chat | The Smart Worker cannot consult the description of the problem for which the expert has been involved. | Introduce a clickable element labelled *View problem details*, displaying the problem description provided by the assigned Support Buddy.<br><br>Make this information accessible both before accepting the message request and throughout the conversation with the expert. |
-| **17** | 3 | Message Request | The information about the expert is limited to their category and team. | Display the expert's skills alongside their category and team, helping the Smart Worker understand why that colleague was selected. |
-| **19** | 2 | Pinboard<br>Colleagues' questions<br>My questions | The category label contributes to visual clutter within the question cards. | Remove category labels from question cards while preserving the remaining metadata. Categories will remain accessible through question details and filtering functionalities, while tags will support keyword-based searches. |
-| **20** | 1 | Buddies – Buddy Cards | The outline surrounding the category label makes a non-interactive element resemble a button. | Remove the outline and display the category as plain informational text, clearly distinguishing it from interactive elements. |
-
-## 5.2 Design rationale for contested violations
-
-### Violation 1 – Notification indicators
-
-**Decision: Disregard.**
-
-The prototype already provides different visual states for the notification bell:
-
-- **Outlined bell:** the user is outside the Notification Center.
-- **Filled bell:** the user is currently viewing the Notification Center.
-- **Indicator next to the bell:** unread notifications are present.
-- **Dot next to an individual notification:** the notification has not yet been read.
-
-The existing design already communicates both the user's current location and the notification status. Therefore, no additional modifications are considered necessary.
-
-### Violation 2 – Pending match request management
-
-**Decision: Disregard.**
-
-The *View request* button redirects the user directly to the profile of the Support Buddy to whom the match request was sent, rather than to the list of available Support Buddies.
-
-Since the Smart Worker can only have one pending match request at a time, introducing a dedicated request management screen would be redundant. The Support Buddy's profile already provides the necessary information and the possibility of cancelling the pending request.
-
-### Violation 8 – User control and freedom
-
-**Decision: Partially addressed.**
-
-Although we will introduce the possibility of editing and deleting submitted answers, we decided to preserve the following design constraints.
-
-**Published questions and accepted solutions**
-
-Published questions cannot be modified, since changing their content could compromise the consistency between the original question and the answers provided by colleagues.
-
-Similarly, answers accepted as solutions cannot be modified or deleted, as they become part of the shared knowledge available on the Pinboard.
-
-**Support Buddy relationship**
-
-JarGone aims to promote a continuous support relationship between the Smart Worker and the assigned Support Buddy.
-
-The Support Buddy is conceived as a stable point of reference, providing continuous assistance and encouraging the development of a professional relationship based on trust and familiarity, rather than acting as an occasional contact.
-
-For this reason, only the Support Buddy can terminate an established match. Smart Workers cannot independently terminate the relationship or establish another match while the current one is active.
-
-To prevent uninformed decisions, a confirmation pop-up will explicitly communicate these constraints before submitting a match request. Smart Workers will still be able to cancel their requests while they are pending.
-
-### Violation 9 – Notification Center navigation
-
-**Decision: Partially addressed.**
-
-Based on the results of the heuristic evaluations, we identified several improvements to be introduced in the high-fidelity prototype of JarGone.
-
-The following plan distinguishes between the planned improvements and the design choices that we decided to preserve.
-
-The violation IDs refer to the numbered list of violations reported in Section 2 under **Mobile version**. Violations already addressed in the medium-fidelity prototype are not included.
-
-## 5.1 Planned improvements
-
-| Violation ID | Severity | Affected screens | Before | Planned improvements |
-|:---:|:---:|---|---|---|
-| **3** | 3 | Home – Team growth | The number of answered questions is displayed without specifying the reference time period. | Introduce a more informative message: *"Your team has answered N questions this week."* |
-| **5** | 2 | Answer submission pop-up | The message *Answer published!* and the *Go to Pinboard* button suggest that the answer is immediately available on the Pinboard. | **Title:** *Answer submitted!*<br><br>**Message:** "Your answer has been sent to the question's author. If accepted as the solution, it will appear on the Pinboard."<br><br>**Button:** Keep only *Back to colleagues' questions*. |
-| **8** | 3 | Question details<br>Answer question | Users cannot edit or delete their previously submitted answers. | After submitting an answer, replace the *Answer question* button with *Edit answer* and *Delete answer*.<br><br>**Edit answer:** Reopen the Answer question screen with the previously submitted answer and the buttons *Discard changes* and *Save changes*. The updated answer replaces the previous one and becomes visible to the question's author.<br><br>**Delete answer:** Introduce a confirmation pop-up with *Keep answer* and *Delete answer*.<br><br>Both operations will include confirmation and success feedback and will only be available while the question is still open. |
-| **8** | 3 | Support Buddy details | Users can submit a match request without being explicitly informed about the constraints of an established match. | Introduce a confirmation pop-up before submitting a match request, informing the Smart Worker that:<br>• Only one Support Buddy can be assigned at a time.<br>• Only the Support Buddy can terminate an established match.<br>• The Smart Worker can cancel the request while it is still pending. |
-| **9** | 2 | Notification Center | There is no direct way to return to the previously visited screen. | Add a back arrow to the header, allowing users to return to the previous screen without restarting their navigation flow. |
+| **10** | 2 | Pinboard | Users cannot select multiple categories simultaneously. | Introduce multi-selection category filters using checkboxes, consistently with the category selection mechanism implemented in the medium-fidelity prototype. |
+| **11** | 1 | My Profile | The department field is labelled in Italian, inconsistently with the English interface. | Replace *Dipartimento* with *Department*, ensuring consistent terminology throughout the application. |
 | **12** | 1 | Jar pop-up | The *Answer others* button is inconsistent with the destination screen title, *Colleagues' questions*. | Rename the button to *Answer colleagues' questions*. |
 | **13** | 1 | Message Request | The two opposite actions use inconsistent labels: *Decline* and *Accept request*. | Standardize the button labels to *Decline* and *Accept*. |
 | **14** | 2 | Answer question | Users can discard an answer without confirming the operation. | Introduce a confirmation pop-up with *Keep editing* and *Discard answer*, followed by appropriate feedback. |
@@ -681,13 +637,19 @@ Since the Smart Worker can only have one pending match request at a time, introd
 
 **Decision: Partially addressed.**
 
-Although we will introduce the possibility of editing and deleting submitted answers, we decided to preserve the following design constraints.
+Although we will introduce the possibility of deleting published questions and editing or deleting submitted answers, we decided to preserve the following design constraints.
 
 **Published questions and accepted solutions**
 
 Published questions cannot be modified, since changing their content could compromise the consistency between the original question and the answers provided by colleagues.
 
-Similarly, answers accepted as solutions cannot be modified or deleted, as they become part of the shared knowledge available on the Pinboard.
+However, users will be allowed to delete their own published questions, regardless of whether they are open or resolved, preserving their control over previously shared content.
+
+Deleting a question will also remove its associated answers. If the question has already been resolved, it will be removed from the Pinboard.
+
+A confirmation pop-up will explicitly communicate the consequences of deletion to prevent accidental data loss.
+
+Answers accepted as solutions cannot be modified or deleted independently, since doing so would compromise the consistency of the resolved question and its solution.
 
 **Support Buddy relationship**
 
@@ -709,3 +671,14 @@ The Notification Center is a cross-sectional feature accessible from different s
 
 The filled notification bell already communicates the user's current location. Highlighting an unrelated navigation item could instead provide misleading feedback.
 
+### Violation 18 – Question publication efficiency
+
+**Decision: Partially addressed.**
+
+The mandatory draft-saving step has been removed to simplify the question publication process. Users can now initiate the publication process directly from the Ask a question screen without saving their question as a draft.
+
+However, we decided to retain the drag-and-drop interaction, as it represents a distinctive interaction mechanism of JarGone.
+
+Dragging a question into the Jar reinforces the conceptual metaphor of collecting and sharing questions within the team, maintaining consistency with the application's identity and interaction model.
+
+Although this interaction requires an additional step, we consider it a meaningful design choice rather than an unnecessary operation.
