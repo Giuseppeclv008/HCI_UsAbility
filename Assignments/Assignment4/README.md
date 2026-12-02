@@ -652,6 +652,7 @@ The violation IDs refer to the numbered list of violations reported in Section 2
 | **17** | 3 | Message Request | The information about the expert is limited to their category and team. | Display the expert's skills alongside their category and team, helping the Smart Worker understand why that colleague was selected. |
 | **19** | 2 | Pinboard<br>Colleagues' questions<br>My questions | The category label contributes to visual clutter within the question cards. | Remove category labels from question cards while preserving the remaining metadata. Categories will remain accessible through question details and filtering functionalities, while tags will support keyword-based searches. |
 | **20** | 1 | Buddies – Buddy Cards | The outline surrounding the category label makes a non-interactive element resemble a button. | Remove the outline and display the category as plain informational text, clearly distinguishing it from interactive elements. |
+| **22** | 2 | Help & Information (new screen) | Users lack guidance on how to use the application and understand its main features and interaction mechanisms. | Introduce a dedicated help screen accessible through the information icon, providing clear explanations of the application's main features, interaction mechanisms and usage rules. |
 
 ## 5.2 Design rationale for contested violations
 
