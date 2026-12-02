@@ -560,7 +560,7 @@ These screens were selected because they represent the main entry point of the a
 
 They are among the most frequently used screens and allow us to address several heuristic violations identified during the evaluation, including issues related to clarity, error prevention, user control and interaction efficiency.
 
-[Access the interactive Figma prototype]
+[Access the interactive Figma prototype](https://www.figma.com/proto/TCS1QusmE9a7pFfDHyuJfk/Untitled?node-id=0-1&t=HwwoBVh0kE18Yo9F-1)
 
 ### Violations addressed in the medium-fidelity prototype
 
