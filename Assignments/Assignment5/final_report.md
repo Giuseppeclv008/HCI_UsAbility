@@ -150,15 +150,15 @@ For each question we report a summary that combines the answers of all the parti
 
 **Pictures of participants' work set-ups**, shared by some interviewees:
 
-<p align="center"><img src="A1/images/image.png" width="420"></p>
+<p align="center"><img src="Assignment1/photo/image.png" width="420"></p>
 
 *Figure 1. A dedicated home workspace with a separate desk, external monitor, ergonomic chair and a clean environment designed to reduce distractions.*
 
-<p align="center"><img src="A1/images/image_2.png" width="420"></p>
+<p align="center"><img src="Assignment1/photo/image_2.png" width="420"></p>
 
 *Figure 2. A more complex set-up with multiple monitors, external keyboard, laptop stand and additional equipment supporting long technical work sessions.*
 
-<p align="center"><img src="A1/images/image_3.jpeg" width="420"></p>
+<p align="center"><img src="Assignment1/photo/image_3.jpeg" width="420"></p>
 
 *Figure 3. A home workspace in a shared living area, with natural light, an external monitor and an ergonomic chair.*
 
