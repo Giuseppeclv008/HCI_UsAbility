@@ -81,13 +81,13 @@ Finally, **Task 7 was introduced as an additional task**, not directly derived f
 
 | # | Task | Success criteria | Methodology | Metrics |
 | --- | --- | --- | --- | --- |
-| 1 | Ask your colleagues about a Microsoft Teams crash | Publishes a question with title, category and description, and it is visible as open among the participant's questions| Think-aloud | Success rate (0-100) |
-| 2 | A colleague has replied; confirm that your problem has been solved | The question is resolved with the colleague's reply accepted as the solution | Think-aloud | Success rate (0-100) |
-| 3 | Reply to a colleague's question about technical support | An answer is submitted to a question associated to the category "Technical support" | Think-aloud | Success rate (0-100) |
-| 4 | Ask an available colleague who knows about onboarding to be your Support Buddy | A match request is submitted to an available support buddy associated to the category Onboarding | Think-aloud | Success rate (0-100) |
-| 5 | The support buddy has accepted your request; send a message to your support buddy | A message is sent from the chat with the current support buddy | Silent observation | Time on task |
-| 6 | Your support buddy has suggested a specialist. Discuss with the specialist about your doubt | Accepts the specialist's request and exchanges at least one message | Think-aloud | Success rate (0-100) |
-| 7 | Find out how many questions your team has solved this month and open one of them | Goes to the plant screen and clicks on a leaf, opening the corresponding question | Think-aloud | Non-critical errors |
+| 1 | Ask your colleagues about a Microsoft Teams crash | Publishes a question with title, category and description, and it is visible as open among the participant's questions| Silent observation | Success rate (0-100);<br>Critical errors;<br>Non-critical errors;<br>Time on task |
+| 2 | A colleague has replied; confirm that your problem has been solved | The question is resolved with the colleague's reply accepted as the solution | Silent observation | Success rate (0-100);<br>Critical errors;<br>Non-critical errors;<br>Time on task |
+| 3 | Reply to a colleague's question about technical support | An answer is submitted to a question associated to the category "Technical support" | Silent observation | Success rate (0-100);<br>Critical errors;<br>Non-critical errors;<br>Time on task |
+| 4 | Ask an available colleague who knows about onboarding to be your Support Buddy | A match request is submitted to an available support buddy associated to the category Onboarding | Silent observation | Success rate (0-100);<br>Critical errors;<br>Non-critical errors;<br>Time on task |
+| 5 | The support buddy has accepted your request; send a message to your support buddy | A message is sent from the chat with the current support buddy | Silent observation | Success rate (0-100);<br>Critical errors;<br>Non-critical errors;<br>Time on task |
+| 6 | Your support buddy has suggested a specialist. Discuss with the specialist about your doubt | Accepts the specialist's request and exchanges at least one message | Think-aloud | Success rate (0-100);<br>Critical errors;<br>Non-critical errors; |
+| 7 | Find out how many questions your team has solved this month and open one of them | Goes to the plant screen and clicks on a leaf, opening the corresponding question | Silent observation | Success rate (0-100);<br>Critical errors;<br>Non-critical errors;<br>Time on task |
 
 **Wizard**
 Task 2: `simulate/colleague-answer`
